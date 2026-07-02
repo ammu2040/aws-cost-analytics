@@ -1,0 +1,11 @@
+date,service,cost,unit,month,day
+2026-06-30,AWS Data Transfer,-0.0,USD,2026-06,Tuesday
+2026-06-30,AWS Glue,0.0,USD,2026-06,Tuesday
+2026-06-30,AWS Key Management Service,0.0,USD,2026-06,Tuesday
+2026-06-30,AWS Secrets Manager,0.0,USD,2026-06,Tuesday
+2026-06-30,EC2 - Other,0.0,USD,2026-06,Tuesday
+2026-06-30,Amazon Simple Notification Service,0.0,USD,2026-06,Tuesday
+2026-06-30,Amazon Simple Storage Service,0.0,USD,2026-06,Tuesday
+2026-07-01,AWS Glue,0.0,USD,2026-07,Wednesday
+2026-07-01,EC2 - Other,-0.0,USD,2026-07,Wednesday
+2026-07-01,Tax,0.0,USD,2026-07,Wednesday

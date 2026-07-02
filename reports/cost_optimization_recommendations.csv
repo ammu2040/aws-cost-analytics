@@ -1,0 +1,9 @@
+service,total_cost,recommendation
+Tax,0.0,Review service usage regularly.
+EC2 - Other,0.0,"Stop idle EC2 instances, use Reserved Instances or Savings Plans."
+Amazon Simple Storage Service,0.0,Review service usage regularly.
+Amazon Simple Notification Service,0.0,Review service usage regularly.
+AWS Secrets Manager,0.0,Review service usage regularly.
+AWS Key Management Service,0.0,Review service usage regularly.
+AWS Glue,0.0,Review service usage regularly.
+AWS Data Transfer,0.0,Review service usage regularly.
